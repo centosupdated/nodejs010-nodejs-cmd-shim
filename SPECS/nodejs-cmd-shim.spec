@@ -4,8 +4,8 @@
 %{?nodejs_find_provides_and_requires}
 
 Name:           %{?scl_prefix}nodejs-cmd-shim
-Version:        1.1.0
-Release:        4.1%{?dist}
+Version:        2.0.0
+Release:        1%{?dist}
 Summary:        Used to create executable scripts on Windows and Unix
 BuildArch:      noarch
 ExclusiveArch: %{nodejs_arches} noarch
@@ -60,6 +60,9 @@ rm -rf %buildroot
 %doc README.md LICENSE
 
 %changelog
+* Fri Jan 09 2015 Tomas Hrcka <thrcka@redhat.com> - 2.0.0-1
+- New upstream release 2.0.0
+
 * Thu Nov 07 2013 Tomas Hrcka <thrcka@redhat.com> - 1.1.0-4.1
 - Software collections support
 
